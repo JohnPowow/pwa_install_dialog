@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9d5e8">
+  <title>catappthatallowsyoutotestreallylongmanifestnamesandmakesureitwontbecutoffandlookscarytotheuser</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./cat.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <img class="cat" src="./cat.svg" alt="" width="112" height="112">
+    <p class="eyebrow">A LITTLE TEST FOR A VERY LONG NAME</p>
+    <h1>PWA Install Dialog Test</h1>
+    <p class="intro">Let’s see how Microsoft Edge handles a really long app name in its native install dialog.</p>
+
+    <div class="install-area">
+      <button id="install" type="button" hidden>Install app</button>
+      <p id="install-help">If the button isn’t available, use the install icon in Edge’s address bar, or open <strong>Settings and more &gt; Apps</strong>.</p>
+    </div>
+
+    <section class="instructions" aria-labelledby="check-heading">
+      <h2 id="check-heading">What to look for</h2>
+      <p>Check how Edge marks truncation of the long app name. Record where the ellipsis appears and whether Edge’s own “app” suffix stays visible.</p>
+      <p>Compare what you see with the expected design before deciding whether middle or end truncation is correct.</p>
+    </section>
+  </main>
+</body>
+</html>
