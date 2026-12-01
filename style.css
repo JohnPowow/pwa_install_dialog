@@ -1,0 +1,112 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #443651;
+  background: #f9d5e8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  background: linear-gradient(135deg, #fbd4e4, #e1d7fa);
+}
+
+.card {
+  width: min(100%, 600px);
+  padding: 44px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.91);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 28px;
+  box-shadow: 0 20px 60px rgba(111, 73, 128, 0.15);
+}
+
+.cat {
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 28px;
+}
+
+.eyebrow {
+  color: #a75487;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 10px 0 12px;
+  color: #382743;
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+  line-height: 1.15;
+}
+
+.intro {
+  max-width: 430px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.install-area {
+  margin: 28px auto;
+}
+
+button {
+  padding: 13px 28px;
+  border: 0;
+  border-radius: 999px;
+  background: #c34f91;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a73d7c;
+}
+
+button:focus-visible {
+  outline: 3px solid #6c3e8c;
+  outline-offset: 3px;
+}
+
+#install-help {
+  max-width: 400px;
+  margin: 16px auto 0;
+  color: #6d5e76;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.instructions {
+  padding: 22px 24px;
+  border-radius: 18px;
+  background: #f9f1fb;
+  text-align: left;
+}
+
+.instructions h2 {
+  margin: 0 0 8px;
+  color: #644374;
+  font-size: 1rem;
+}
+
+.instructions p {
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 32px 24px;
+  }
+}
